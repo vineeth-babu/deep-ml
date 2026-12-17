@@ -6,4 +6,4 @@ def softmax(scores: list[float]) -> list[float]:
     sum=0
     for num in scores:
         sum=sum+(math.exp(num-m))
-    return list(math.exp(x-num)/sum for x in scores)
+    return list(math.exp(x-m)/sum for x in scores)
