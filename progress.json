@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:46:32.939Z",
+  "generated_at": "2026-12-23T14:21:03.753Z",
   "items": {
     "problem:23": {
       "kind": "problem",
@@ -91,6 +91,19 @@
       "last_pushed_at": "2026-12-18T12:46:32.039Z",
       "language": "python",
       "lines": 25
+    },
+    "problem:36": {
+      "kind": "problem",
+      "id": "36",
+      "title": "Calculate Accuracy Score",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/36",
+      "path": "problems/0036-calculate-accuracy-score",
+      "first_solved_at": "2026-12-23T14:21:02.738Z",
+      "last_pushed_at": "2026-12-23T14:21:02.738Z",
+      "language": "python",
+      "lines": 5
     }
   }
 }
